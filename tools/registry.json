@@ -1,0 +1,627 @@
+{
+ "rows": [
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Ecological Environment Code of the PRC (adopted 12 March 2026) - summary",
+   "zh": "中华人民共和国生态环境法典（2026年3月12日通过） - 原文摘要",
+   "raw": "Ecological Environment Code of the PRC (adopted 12 March 2026)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Environmental Protection Law of the PRC (2014 revision) - summary",
+   "zh": "中华人民共和国环境保护法（2014年修订） - 原文摘要",
+   "raw": "Environmental Protection Law of the PRC (2014 revision)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Solid Waste Law of the PRC (2020 revision) - summary",
+   "zh": "中华人民共和国固体废物污染环境防治法（2020年修订） - 原文摘要",
+   "raw": "Law on Prevention and Control of Environmental Pollution by Solid Waste (2020 revision, includes hazardou"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "New Chemical Substances Registration Measures (MEE Order 12, 2020) - summary",
+   "zh": "新化学物质环境管理登记办法（生态环境部令第12号，2020年） - 原文摘要",
+   "raw": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 12, 2020)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary",
+   "zh": "新化学物质环境管理登记办法（2026年10月公布） - 原文摘要",
+   "raw": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 40, published Oc"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Provisions on the Environmental Administration of New Chemical Substances (2003) - summary",
+   "zh": "新化学物质环境管理办法（2003年，英文译本） - 原文摘要",
+   "raw": "Provisions on the Environmental Administration of New Chemical Substances (old MEE rules, 2003)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "First Import and Toxic Chemicals Provisions (1994) - summary",
+   "zh": "化学品首次进口及有毒化学品进出口环境管理规定（1994年，英文译本） - 原文摘要",
+   "raw": "Provisions on the First Import of Chemicals and the Import and Export of Toxic Chemicals"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Regulation on Control of Precursor Chemicals (2019 text) - summary",
+   "zh": "易制毒化学品管理条例（2019年文本） - 原文摘要",
+   "raw": "Regulation on Control of Precursor Chemicals (State Council Order 445, 2019 text)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Regulation on Management of Ozone-Depleting Substances (2026 text) - summary",
+   "zh": "消耗臭氧层物质管理条例（2026年文本） - 原文摘要",
+   "raw": "Regulation on Management of Ozone-Depleting Substances (2026 text)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical core horizontal law",
+   "en": "Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary",
+   "zh": "危险化学品安全管理条例（国务院令第591号） - 原文摘要",
+   "raw": "Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591, revised 2013)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical industries law",
+   "en": "Regulation on Pesticide Administration (2022 revision) - summary",
+   "zh": "农药管理条例（2022年修订） - 原文摘要",
+   "raw": "Regulation on Pesticide Administration (State Council, 2022 revision)"
+  },
+  {
+   "type": "source",
+   "folder": "sources/Chemical industries law",
+   "en": "Regulation on the Supervision and Administration of Cosmetics (State Council Order 727) - summary",
+   "zh": "化妆品监督管理条例（国务院令第727号） - 原文摘要",
+   "raw": "Regulation on the Supervision and Administration of Cosmetics (State Council Order 727, 2020)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Ecological Environment Code of the PRC",
+   "zh": "中华人民共和国生态环境法典",
+   "raw": "Ecological Environment Code of the PRC (adopted 12 March 2026)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Environmental Protection Law of the PRC",
+   "zh": "中华人民共和国环境保护法",
+   "raw": "Environmental Protection Law of the PRC (2014 revision)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Law on the Prevention and Control of Environmental Pollution by Solid Waste",
+   "zh": "中华人民共和国固体废物污染环境防治法",
+   "raw": "Law on Prevention and Control of Environmental Pollution by Solid Waste (2020 revision, includes hazardou"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "New Chemical Substances Registration Measures (MEE Order 12)",
+   "zh": "新化学物质环境管理登记办法（生态环境部令第12号）",
+   "raw": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 12, 2020)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "New Chemical Substances Registration Measures (MEE Order 40)",
+   "zh": "新化学物质环境管理登记办法（2026年）",
+   "raw": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 40, published Oc"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Provisions on the Environmental Administration of New Chemical Substances (SEPA Order 17)",
+   "zh": "新化学物质环境管理办法（国家环境保护总局令第17号）",
+   "raw": "Provisions on the Environmental Administration of New Chemical Substances (old MEE rules, 2003)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Provisions on the First Import of Chemicals and the Import and Export of Toxic Chemicals",
+   "zh": "化学品首次进口及有毒化学品进出口环境管理规定",
+   "raw": "Provisions on the First Import of Chemicals and the Import and Export of Toxic Chemicals"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Regulation on Control of Precursor Chemicals",
+   "zh": "易制毒化学品管理条例",
+   "raw": "Regulation on Control of Precursor Chemicals (State Council Order 445, 2019 text)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Regulation on Management of Ozone-Depleting Substances",
+   "zh": "消耗臭氧层物质管理条例",
+   "raw": "Regulation on Management of Ozone-Depleting Substances (2026 text)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Core horizontal",
+   "en": "Regulation on the Safety Management of Hazardous Chemicals",
+   "zh": "危险化学品安全管理条例",
+   "raw": "Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591, revised 2013)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Industries",
+   "en": "Regulation on Pesticide Administration",
+   "zh": "农药管理条例",
+   "raw": "Regulation on Pesticide Administration (State Council, 2022 revision)"
+  },
+  {
+   "type": "legislation",
+   "folder": "legislation/Industries",
+   "en": "Regulation on the Supervision and Administration of Cosmetics",
+   "zh": "化妆品监督管理条例",
+   "raw": "Regulation on the Supervision and Administration of Cosmetics (State Council Order 727, 2020)"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Chemical substance pollution risk control and new pollutants",
+   "zh": "化学物质污染风险管控与新污染物"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Pollutant discharge permits",
+   "zh": "排污许可"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Ecological and environmental impact assessment",
+   "zh": "生态环境影响评价"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Hazardous waste - catalogue, identification, transfer manifests and permits",
+   "zh": "危险废物 - 名录、鉴别、转移联单与许可"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Extended producer responsibility and packaging waste",
+   "zh": "生产者责任延伸与包装废物"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Environmental enforcement and penalties",
+   "zh": "生态环境执法与处罚"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "New chemical substance registration - regular, simplified and record-filing",
+   "zh": "新化学物质环境管理登记 - 常规登记、简易登记与备案"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Inventory of Existing Chemical Substances in China (IECSC)",
+   "zh": "中国现有化学物质名录"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Hazardous chemicals - definition and the Catalogue of Hazardous Chemicals",
+   "zh": "危险化学品 - 定义与危险化学品目录"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Hazardous chemicals permits - safe production, safe use and business operation",
+   "zh": "危险化学品许可 - 安全生产许可、安全使用许可与经营许可"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Hazardous chemicals registration and emergency consultation",
+   "zh": "危险化学品登记与应急咨询"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Safety data sheets and safety labels for hazardous chemicals",
+   "zh": "化学品安全技术说明书与化学品安全标签"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Highly toxic chemicals and explosive-precursor hazardous chemicals",
+   "zh": "剧毒化学品与易制爆危险化学品"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Transport of hazardous chemicals",
+   "zh": "危险化学品运输"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Precursor chemicals - categories, licences and record-filing",
+   "zh": "易制毒化学品 - 分类、许可与备案"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Ozone-depleting substances - controlled list, quotas and import-export approval",
+   "zh": "消耗臭氧层物质 - 受控清单、配额与进出口审批"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Toxic chemicals import and export - registration and prior informed consent",
+   "zh": "有毒化学品进出口 - 登记与事先知情同意"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Cosmetics registration and notification - special and general cosmetics",
+   "zh": "化妆品注册与备案 - 特殊化妆品与普通化妆品"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Cosmetic new raw materials",
+   "zh": "化妆品新原料"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Cosmetic labeling, efficacy claims and safety assessment",
+   "zh": "化妆品标签、功效宣称与安全评估"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Pesticide registration and production and business licences",
+   "zh": "农药登记与农药生产、经营许可"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Hygiene pesticides - household insecticides and public health pest control",
+   "zh": "卫生用农药 - 家用卫生杀虫剂与卫生害虫防治"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Detergents and cleaning products - product boundaries in Chinese law",
+   "zh": "洗涤剂与清洁产品 - 中国法规中的产品界定"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Chinese legal hierarchy - laws, administrative regulations, departmental rules and standards",
+   "zh": "中国法律体系 - 法律、行政法规、部门规章与标准"
+  },
+  {
+   "type": "concept",
+   "folder": "concepts",
+   "en": "Acronyms and glossary",
+   "zh": "缩略语和术语表"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "National People's Congress and its Standing Committee (NPC)",
+   "zh": "全国人民代表大会及其常务委员会"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "State Council",
+   "zh": "国务院"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Ministry of Ecology and Environment (MEE)",
+   "zh": "生态环境部"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Local people's governments and ecology and environment authorities",
+   "zh": "地方人民政府与生态环境主管部门"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Work safety supervision authorities and the Ministry of Emergency Management (MEM)",
+   "zh": "安全生产监督管理部门与应急管理部"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Ministry of Public Security (MPS)",
+   "zh": "公安部"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Ministry of Transport (MOT)",
+   "zh": "交通运输部"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "International chemical conventions (Montreal, Rotterdam, Stockholm, Basel, Minamata)",
+   "zh": "国际化学品公约（蒙特利尔、鹿特丹、斯德哥尔摩、巴塞尔、水俣）"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "General Administration of Customs (GACC)",
+   "zh": "海关总署"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Ministry of Commerce (MOFCOM)",
+   "zh": "商务部"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "National Medical Products Administration (NMPA)",
+   "zh": "国家药品监督管理局"
+  },
+  {
+   "type": "entity",
+   "folder": "entities",
+   "en": "Ministry of Agriculture and Rural Affairs (MARA)",
+   "zh": "农业农村部"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Core horizontal legislation - start here",
+   "zh": "核心横向法规 - 入门"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Core horizontal legislation - overview of decision-making bodies and timeline",
+   "zh": "核心横向法规 - 决策机构与时间线概览"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Core horizontal legislation - how the core laws fit together",
+   "zh": "核心横向法规 - 核心法规如何相互衔接"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Core horizontal legislation - deadlines and action checklist",
+   "zh": "核心横向法规 - 期限与行动清单"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "China and EU comparison - how Chinese chemical law maps to EU law",
+   "zh": "中国与欧盟比较 - 中国化学品法规与欧盟法规的对应"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Ecological Environment Code - what it consolidates and what changed on 2026-08-15",
+   "zh": "生态环境法典 - 整合内容与2026年8月15日起的变化"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Pollution control under the Code - discharge permits, EIA and chemical risk control",
+   "zh": "法典下的污染防治 - 排污许可、环评与化学物质风险管控"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Solid and hazardous waste management - from the Solid Waste Law to the Code",
+   "zh": "固体废物与危险废物管理 - 从固体废物污染环境防治法到法典"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "New chemical substance registration in China - MEE Order 40 and what changed from Order 12",
+   "zh": "中国新化学物质环境管理登记 - 2026年办法及与第12号令相比的变化"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Hazardous chemicals safety management - catalogue, permits, registration, SDS and transport",
+   "zh": "危险化学品安全管理 - 目录、许可、登记、安全技术说明书与运输"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Ozone-depleting substances - quotas, permits and the 2026 revision",
+   "zh": "消耗臭氧层物质 - 配额、许可与2026年修订"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Core horizontal legislation",
+   "en": "Precursor chemicals and toxic chemical trade controls",
+   "zh": "易制毒化学品与有毒化学品贸易管制"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries",
+   "en": "Industries - start here",
+   "zh": "行业 - 入门"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries",
+   "en": "Industries - alignment matrix with core horizontal legislation",
+   "zh": "行业 - 与核心横向法规的衔接矩阵"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Detergents and cleaning products",
+   "en": "Detergents and cleaning products - start here",
+   "zh": "洗涤剂与清洁产品 - 入门",
+   "industry": "Detergents and cleaning products"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Detergents and cleaning products",
+   "en": "Detergents and cleaning products - alignment with core horizontal legislation",
+   "zh": "洗涤剂与清洁产品 - 与核心横向法规的衔接",
+   "industry": "Detergents and cleaning products"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Detergents and cleaning products",
+   "en": "Detergents and cleaning products - deadlines and action checklist",
+   "zh": "洗涤剂与清洁产品 - 期限与行动清单",
+   "industry": "Detergents and cleaning products"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Cosmetics and personal care",
+   "en": "Cosmetics and personal care - start here",
+   "zh": "化妆品与个人护理 - 入门",
+   "industry": "Cosmetics and personal care"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Cosmetics and personal care",
+   "en": "Cosmetics and personal care - alignment with core horizontal legislation",
+   "zh": "化妆品与个人护理 - 与核心横向法规的衔接",
+   "industry": "Cosmetics and personal care"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Cosmetics and personal care",
+   "en": "Cosmetics and personal care - deadlines and action checklist",
+   "zh": "化妆品与个人护理 - 期限与行动清单",
+   "industry": "Cosmetics and personal care"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Agrochemicals and pesticides",
+   "en": "Agrochemicals and pesticides - start here",
+   "zh": "农药与农用化学品 - 入门",
+   "industry": "Agrochemicals and pesticides"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Agrochemicals and pesticides",
+   "en": "Agrochemicals and pesticides - alignment with core horizontal legislation",
+   "zh": "农药与农用化学品 - 与核心横向法规的衔接",
+   "industry": "Agrochemicals and pesticides"
+  },
+  {
+   "type": "analysis",
+   "folder": "analyses/Industries/Agrochemicals and pesticides",
+   "en": "Agrochemicals and pesticides - deadlines and action checklist",
+   "zh": "农药与农用化学品 - 期限与行动清单",
+   "industry": "Agrochemicals and pesticides"
+  },
+  {
+   "type": "hub",
+   "folder": "",
+   "en": "index",
+   "zh": "索引"
+  },
+  {
+   "type": "hub",
+   "folder": "",
+   "en": "overview",
+   "zh": "概述"
+  },
+  {
+   "type": "hub",
+   "folder": "",
+   "en": "log",
+   "zh": "更新日志"
+  },
+  {
+   "type": "hub",
+   "folder": "",
+   "en": "open-questions",
+   "zh": "待解决问题"
+  }
+ ],
+ "raws": [
+  {
+   "short": "Ecological Environment Code of the PRC (adopted 12 March 2026)",
+   "folder": "core",
+   "zh": "中华人民共和国生态环境法典（2026年3月12日通过）"
+  },
+  {
+   "short": "Environmental Protection Law of the PRC (2014 revision)",
+   "folder": "core",
+   "zh": "中华人民共和国环境保护法（2014年修订）"
+  },
+  {
+   "short": "Law on Prevention and Control of Environmental Pollution by Solid Waste (2020 revision, includes hazardou",
+   "folder": "core",
+   "zh": "中华人民共和国固体废物污染环境防治法（2020年修订）"
+  },
+  {
+   "short": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 12, 2020)",
+   "folder": "core",
+   "zh": "新化学物质环境管理登记办法（生态环境部令第12号，2020年）"
+  },
+  {
+   "short": "Measures for Environmental Management Registration of New Chemical Substances (MEE Order 40, published Oc",
+   "folder": "core",
+   "zh": "新化学物质环境管理登记办法（2026年10月公布）"
+  },
+  {
+   "short": "Provisions on the Environmental Administration of New Chemical Substances (old MEE rules, 2003)",
+   "folder": "core",
+   "zh": "新化学物质环境管理办法（2003年，英文译本）"
+  },
+  {
+   "short": "Provisions on the First Import of Chemicals and the Import and Export of Toxic Chemicals",
+   "folder": "core",
+   "zh": "化学品首次进口及有毒化学品进出口环境管理规定（1994年，英文译本）"
+  },
+  {
+   "short": "Regulation on Control of Precursor Chemicals (State Council Order 445, 2019 text)",
+   "folder": "core",
+   "zh": "易制毒化学品管理条例（2019年文本）"
+  },
+  {
+   "short": "Regulation on Management of Ozone-Depleting Substances (2026 text)",
+   "folder": "core",
+   "zh": "消耗臭氧层物质管理条例（2026年文本）"
+  },
+  {
+   "short": "Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591, revised 2013)",
+   "folder": "core",
+   "zh": "危险化学品安全管理条例（国务院令第591号）"
+  },
+  {
+   "short": "Regulation on Pesticide Administration (State Council, 2022 revision)",
+   "folder": "ind",
+   "zh": "农药管理条例（2022年修订）"
+  },
+  {
+   "short": "Regulation on the Supervision and Administration of Cosmetics (State Council Order 727, 2020)",
+   "folder": "ind",
+   "zh": "化妆品监督管理条例（国务院令第727号）"
+  }
+ ]
+}

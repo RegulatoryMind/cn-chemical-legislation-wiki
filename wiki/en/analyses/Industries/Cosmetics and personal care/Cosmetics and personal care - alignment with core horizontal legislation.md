@@ -1,0 +1,79 @@
+---
+type: analysis
+title: Cosmetics and personal care - alignment with core horizontal legislation
+lang: en
+counterpart: "[[化妆品与个人护理 - 与核心横向法规的衔接]]"
+status: n/a
+jurisdiction: China (mainland)
+reference: n/a
+effective_date: n/a
+last_verified: 2026-12-16
+sources: [[Regulation on the Supervision and Administration of Cosmetics (State Council Order 727) - summary]], [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary]], [[New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary]], [[New Chemical Substances Registration Measures (MEE Order 12, 2020) - summary]], [[Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary]], [[Regulation on Control of Precursor Chemicals (2019 text) - summary]], [[Regulation on Management of Ozone-Depleting Substances (2026 text) - summary]], [[First Import and Toxic Chemicals Provisions (1994) - summary]]
+tags: [industry, cosmetics, eco-code, new-chemicals, hazardous-chemicals, precursors, ozone, epr, waste]
+---
+
+# Cosmetics and personal care - alignment with core horizontal legislation
+
+> **Key takeaways**
+> *What this page is for: show which core chemical and environmental laws apply to cosmetics and their ingredients, and where cosmetics are carved out.*
+> - **Status:** The cosmetics Regulation (in force since 2021-01-01) never refers to a core chemical or environmental law; all links come from the core acts themselves.
+> - **Impact on products, labels or dossiers:** A new ingredient not in IECSC may need both NMPA filing and MEE new chemical substance registration; finished cosmetics are excluded from MEE registration and from the 1994 first-import rules.
+> - **Deadlines:** The 2026 New Chemical Substances Registration Measures apply since 2026-10-24 and the Code since 2026-08-15; both apply to cosmetics makers as users of chemical substances.
+> - **Link to core law:** The hazardous chemicals Regulation does not exclude cosmetics (Art. 97 is silent), so raw materials in the Catalogue of Hazardous Chemicals are fully covered; precursor rules apply to solvents and acids such as acetone and hydrochloric acid.
+> - **Open risk:** Whether a finished cosmetic can itself be a hazardous chemical depends on the Catalogue, which is not in the raw data.
+
+## Summary
+The [[Regulation on the Supervision and Administration of Cosmetics]] is a self-contained product law: it cites only the Administrative Licensing, Import and Export Commodity Inspection, E-Commerce and Advertising laws and contains no environmental, chemical-hazard or packaging-waste provisions (Source: [[Regulation on the Supervision and Administration of Cosmetics (State Council Order 727) - summary]], Art. 27(3), 45(1), 67, 69). The core laws reach cosmetics from their side: the [[Ecological Environment Code of the PRC]] names the drug regulatory administration among the chemical risk control supervisors and binds every enterprise that uses chemical substances to produce products; the [[New Chemical Substances Registration Measures (MEE Order 40)]] exclude cosmetics as products but not their new-substance ingredients; the [[Regulation on the Safety Management of Hazardous Chemicals]] does not exclude cosmetics; the 1994 first-import provisions do.
+
+## Alignment map
+Relationship codes: Builds on / Lex specialis / Excluded from core law / Stricter than core law / Parallel / Trigger.
+
+| Core law | Relationship | How the sector rule uses or interprets it | Sector-rule provision | Practical consequence |
+|---|---|---|---|---|
+| Code - chemical substance pollution risk control (Art. 644, 646) | Parallel | Production, import, storage, transport, sale, use and disposal of chemical substances must follow state rules; drug regulatory administration is among the supervising departments (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 644, 646, PDF p. 132-133) | Art. 5(1): other State Council departments act within their remits | Cosmetics makers are chemical users under the Code as well as cosmetics firms |
+| Code - chemical substance pollution information survey (Art. 647) | Parallel | Enterprises using chemical substances to produce products must supply properties, quantities, uses, hazards, emissions (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 647, PDF p. 133) | none | Expect MEE survey requests for ingredient data |
+| Code - List of Key Controlled New Pollutants (Art. 649; penalty Art. 1205) | Parallel | Producing products with listed substances must follow the bans/restrictions; fines from CNY 100,000 (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 649, 1205, PDF p. 133, 260) | Art. 15 (NMPA prohibited raw materials) is a separate list | Screen formulas against both lists; neither list is in the raw data |
+| Code - new chemical substance registration (Art. 650-651; penalties Art. 1206-1207) | Parallel | Registration before producing or importing a new chemical substance; ban on making products with unregistered new substances (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 650-651, 1207, PDF p. 133, 260) | Art. 11 (NMPA new raw materials) | Dual check for new ingredients; fines CNY 200,000-1,000,000 under Art. 1207 |
+| New Chemical Substances Registration Measures 2026 (Art. 2(2)(i)) | Excluded from core law | Cosmetics as products are excluded, except where changed to other industrial uses; new chemical substances serving as raw materials and intermediates of cosmetics are not excluded (Source: [[New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary\|NCS Measures 2026]], Art. 2(2)(i)) | Art. 3, 11 | No MEE registration for a finished cosmetic; ingredient importers/producers register non-IECSC substances (interpretation) |
+| New Chemical Substances Registration Measures 2026 (Art. 11(2)) | Trigger | If a cosmetic product is itself a new chemical substance and is to be switched to another industrial use, its producer or importer may apply for registration (Source: [[New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary\|NCS Measures 2026]], Art. 11(2)) | none | Re-using a cosmetic-only substance in detergents triggers MEE registration |
+| New Chemical Substances Registration Measures, MEE Order No. 12 (repealed 2026-10-24) | Excluded from core law | Same exclusion and exception, wording "医药" and including pesticides in the list (Source: [[New Chemical Substances Registration Measures (MEE Order 12, 2020) - summary\|Order 12]], Art. 2(2)(i)) | none | Historical: earlier ingredient registrations were made under this text |
+| Hazardous chemicals Regulation - scope (Art. 2-3, 97) | Parallel | Art. 97 lists monitored chemicals, drugs and pesticides that are hazardous chemicals and excludes civil explosives, fireworks, radioactive, nuclear and defence materials; cosmetics are not mentioned (Source: [[Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary\|HC Reg.]], Art. 2-3, 97) | none | Raw materials in the Catalogue (e.g. solvents) are fully covered; status of finished cosmetics depends on the Catalogue (open) |
+| Hazardous chemicals Regulation - SDS, safety labels, registration (Art. 15, 66-67) | Parallel | Producers of hazardous chemicals supply SDS and safety labels; producers and importers register (Source: [[Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary\|HC Reg.]], Art. 15, 66-67) | Art. 35-37 (cosmetic labels) | Ingredient suppliers provide SDS; the consumer cosmetic label follows the cosmetics Regulation (interpretation) |
+| Hazardous chemicals Regulation - permits and transport (Art. 14, 29, 33, 43) | Parallel | Safe production permit, safe use permit for chemical enterprises above thresholds, business permit, transport permits (Source: [[Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary\|HC Reg.]], Art. 14, 29, 33, 43) | Art. 27 (cosmetics production licence), 39 (storage and transport) | A cosmetics licence does not replace hazardous chemicals permits for storing or trading listed raw materials (interpretation) |
+| Precursor chemicals Regulation (Art. 2, 5, 13, 17, 20, Annex) | Parallel | Category 2 includes chloroform and ethyl ether; Category 3 includes toluene, acetone, methyl ethyl ketone, sulfuric and hydrochloric acid; purchase and transport record-filing (Source: [[Regulation on Control of Precursor Chemicals (2019 text) - summary\|Precursor Reg.]], Art. 13, 17, 20, Annex) | none | Purchases of such solvents/acids for cosmetics production need filing; packaging must show name, formula and composition (Art. 4) |
+| ODS Regulation (Art. 3, 5) | Parallel | ODS used as aerosols (气雾剂), solvents and cleaning agents are phased out; "use" excludes using products that contain ODS (Source: [[Regulation on Management of Ozone-Depleting Substances (2026 text) - summary\|ODS Reg.]], Art. 3(2), 5) | none | Aerosol cosmetics must not use phased-out ODS propellants (interpretation) |
+| 1994 first-import and toxic chemicals provisions (Art. 3) | Excluded from core law | "not applicable to food additives, pharmaceuticals, veterinary drugs, cosmetics of radioactive materials" (Source: [[First Import and Toxic Chemicals Provisions (1994) - summary\|1994 Provisions]], Art. 3) | none | No first-import registration for cosmetics; wording garbled and validity unclear |
+| Code - packaging and EPR (Art. 959, 973, 977; penalty Art. 1224) | Parallel | EPR system; reasonable packaging and mandatory excessive-packaging standards; take-back of products and packaging on the compulsory recycling list (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 959, 973, 977, 1224, PDF p. 194-199, 264) | Art. 30(1) (direct-contact packaging to standards) | Packaging design must satisfy both cosmetics standards and anti-over-packaging standards |
+| Code - hazardous waste and solid waste (Art. 528, 532-533) | Parallel | Hazardous waste per catalogue or identification; management plan, ledger and declaration (Source: [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary\|Code]], Art. 528, 532-533, PDF p. 111-112) | Art. 30(2), 44(1) (no use of expired/discarded cosmetics; harmless treatment or destruction of recalls) | Recalled or expired stock is disposed of under the Code's waste rules (interpretation) |
+
+## Interpretation insights
+1. The cosmetics Regulation contains no environmental provisions; environmental compliance of cosmetics firms rests entirely on the Code (Source: [[Regulation on the Supervision and Administration of Cosmetics (State Council Order 727) - summary]], whole text; [[Ecological Environment Code of the PRC (adopted 12 March 2026) - summary]], Art. 644-652).
+2. "Excluded" in the New Chemical Substances Registration Measures means the finished product only; the exception for raw materials and intermediates brings new cosmetic ingredients back in (Source: [[New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary]], Art. 2(2)(i)).
+3. "New" has two meanings: new to cosmetics in China (NMPA, Art. 11) and not listed in IECSC (MEE, Art. 3). A substance can be new under one and existing under the other (interpretation).
+4. The Code binds the user, not only the importer: making products with unregistered new chemical substances is prohibited (Code Art. 651) - formulators must obtain proof of registration from suppliers (interpretation).
+5. Art. 97 of the hazardous chemicals Regulation is silent on cosmetics; unlike the 1994 Provisions and the New Chemical Substances Measures, it contains no cosmetics exclusion (Source: [[Regulation on the Safety Management of Hazardous Chemicals (State Council Order 591) - summary]], Art. 97).
+6. The cosmetics Regulation's prohibited raw materials list (Art. 15) and the Code's List of Key Controlled New Pollutants (Art. 649) are separate instruments run by different authorities (interpretation).
+7. Recalled products must be remedied, made harmless or destroyed (Cosmetics Reg. Art. 44(1)), which makes the Code's waste chapters the destination rules for recalls (interpretation).
+
+## EU relationship and ecolabels
+- EU: finished cosmetics are excluded from CLP labelling and REACH SDS duties, and a CLP CMR classification automatically triggers a cosmetics ban (EU wiki: Cosmetic Products Regulation (EC) No 1223-2009, How it links to core horizontal legislation). China: no comparable explicit exclusion in the hazardous chemicals Regulation and no automatic trigger from hazard classification into the cosmetics Regulation (Art. 15, 55) (interpretation).
+- EU REACH covers substances in cosmetics for environmental concerns (EU wiki: Cosmetic Products Regulation (EC) No 1223-2009); China reaches cosmetic ingredients through the new chemical substance registration exception (Art. 2(2)(i)) and the Code's chemical risk control chapter.
+- No ecolabel legislation is in the Chinese raw data (the China Environmental Labelling scheme is outside the raw data).
+
+## Gaps, overlaps and frictions
+- **Two "new" lists:** NMPA catalogue of used raw materials vs IECSC; neither is in the raw data (Source: [[Regulation on the Supervision and Administration of Cosmetics (State Council Order 727) - summary]], Art. 14; [[New Chemical Substances Registration Measures (MEE Order 40, 2026) - summary]], Art. 3).
+- **Hazardous status of finished cosmetics:** depends on the Catalogue of Hazardous Chemicals (not in raw data) and on whether the hazardous chemicals rules apply to consumer products - open question.
+- **Boundary with detergents:** hand and body washes are cosmetics (Art. 3, interpretation); toilet soap is excluded (Art. 77(2)); see [[Detergents and cleaning products - product boundaries in Chinese law]].
+- **Boundary with pesticides:** repellents against mosquitoes and flies fall within the pesticide definition (Source: [[Regulation on Pesticide Administration (2022 revision) - summary]], Art. 2(2)(v)); see [[Hygiene pesticides - household insecticides and public health pest control]].
+- **Disinfectants and hand sanitisers:** no rule for them is in the raw data.
+- **1994 Provisions:** "cosmetics of radioactive materials" is likely a translation error for "cosmetics or radioactive materials" (interpretation); current validity unclear.
+
+## What to check when a core law changes
+- [ ] New Chemical Substances Measures: wording of Art. 2(2)(i) (scope of the raw material/intermediate exception) and Art. 11(2).
+- [ ] Code: new items on the List of Key Controlled New Pollutants (Art. 649) and new implementing rules under Art. 644 and 647.
+- [ ] Catalogue of Hazardous Chemicals updates (HC Reg. Art. 3) for cosmetic raw materials and possibly finished products.
+- [ ] Precursor list changes (Precursor Reg. Art. 2(3)) affecting solvents and acids.
+- [ ] Compulsory recycling list and excessive-packaging standards (Code Art. 973, 977).
+- [ ] NMPA catalogues and technical specifications (Cosmetics Reg. Art. 14-16, 79) - outside the raw data.
+
+Related: [[Cosmetics and personal care - start here]] · [[Industries - alignment matrix with core horizontal legislation]] · [[Core horizontal legislation - how the core laws fit together]] · [[Cosmetic new raw materials]] · [[Chemical substance pollution risk control and new pollutants]] · [[Hazardous chemicals - definition and the Catalogue of Hazardous Chemicals]] · [[Precursor chemicals - categories, licences and record-filing]] · [[Extended producer responsibility and packaging waste]] · [[Hazardous waste - catalogue, identification, transfer manifests and permits]]

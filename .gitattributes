@@ -1,0 +1,2 @@
+# Count the Markdown legal texts and wiki pages in GitHub's language statistics
+*.md linguist-detectable=true
